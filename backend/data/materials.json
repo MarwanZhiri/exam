@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": "MacBook Air 13",
+    "category": "Ordinateur portable",
+    "inventory_number": "INV-0001",
+    "description": "Apple M3, 16 Go de RAM, 512 Go SSD. Livré avec son chargeur USB-C."
+  },
+  {
+    "id": 2,
+    "name": "MacBook Pro 14",
+    "category": "Ordinateur portable",
+    "inventory_number": "INV-0002",
+    "description": "Apple M4 Pro, 24 Go de RAM, 1 To SSD. Adapté au montage vidéo."
+  },
+  {
+    "id": 3,
+    "name": "Dell Latitude 5440",
+    "category": "Ordinateur portable",
+    "inventory_number": "INV-0003",
+    "description": "Intel Core i5, 16 Go de RAM, Windows 11. Livré avec une souris."
+  },
+  {
+    "id": 4,
+    "name": "iPad 10e génération",
+    "category": "Tablette",
+    "inventory_number": "INV-0004",
+    "description": "Écran 10,9 pouces, 64 Go, Wi-Fi. Livré avec un étui de protection."
+  },
+  {
+    "id": 5,
+    "name": "Samsung Galaxy Tab S9",
+    "category": "Tablette",
+    "inventory_number": "INV-0005",
+    "description": "Écran 11 pouces, 128 Go, Android. Livrée avec son stylet S Pen."
+  },
+  {
+    "id": 6,
+    "name": "Epson EB-W51",
+    "category": "Projecteur",
+    "inventory_number": "INV-0006",
+    "description": "Projecteur WXGA de 4000 lumens. Câbles HDMI et VGA fournis."
+  },
+  {
+    "id": 7,
+    "name": "BenQ MW560",
+    "category": "Projecteur",
+    "inventory_number": "INV-0007",
+    "description": "Projecteur WXGA de 4000 lumens, léger et transportable."
+  },
+  {
+    "id": 8,
+    "name": "Sony ZV-E10",
+    "category": "Caméra",
+    "inventory_number": "INV-0008",
+    "description": "Appareil hybride pour la vidéo, objectif 16-50 mm, deux batteries."
+  },
+  {
+    "id": 9,
+    "name": "GoPro Hero 12",
+    "category": "Caméra",
+    "inventory_number": "INV-0009",
+    "description": "Caméra d'action étanche, fournie avec une fixation trépied."
+  },
+  {
+    "id": 10,
+    "name": "Rode NT-USB",
+    "category": "Audio",
+    "inventory_number": "INV-0010",
+    "description": "Micro USB pour l'enregistrement de voix et de podcasts."
+  },
+  {
+    "id": 11,
+    "name": "Jabra Evolve2 65",
+    "category": "Audio",
+    "inventory_number": "INV-0011",
+    "description": "Casque sans fil avec micro, adapté aux visioconférences."
+  },
+  {
+    "id": 12,
+    "name": "Adaptateur USB-C vers HDMI",
+    "category": "Accessoire",
+    "inventory_number": "INV-0012",
+    "description": "Adaptateur pour connecter un ordinateur portable à un écran ou un projecteur."
+  }
+]
