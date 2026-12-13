@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Le Petit Prince",
+    "author": "Antoine de Saint-Exupéry",
+    "publication_year": 1943
+  },
+  {
+    "id": 2,
+    "title": "L'Étranger",
+    "author": "Albert Camus",
+    "publication_year": 1942
+  },
+  {
+    "id": 3,
+    "title": "1984",
+    "author": "George Orwell",
+    "publication_year": 1949
+  },
+  {
+    "id": 4,
+    "title": "Les Misérables",
+    "author": "Victor Hugo",
+    "publication_year": 1862
+  },
+  {
+    "id": 5,
+    "title": "Le Seigneur des anneaux",
+    "author": "J. R. R. Tolkien",
+    "publication_year": 1954
+  },
+  {
+    "id": 6,
+    "title": "Dune",
+    "author": "Frank Herbert",
+    "publication_year": 1965
+  },
+  {
+    "id": 7,
+    "title": "Fondation",
+    "author": "Isaac Asimov",
+    "publication_year": 1951
+  },
+  {
+    "id": 8,
+    "title": "Orgueil et Préjugés",
+    "author": "Jane Austen",
+    "publication_year": 1813
+  },
+  {
+    "id": 9,
+    "title": "Le Comte de Monte-Cristo",
+    "author": "Alexandre Dumas",
+    "publication_year": 1844
+  },
+  {
+    "id": 10,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "publication_year": 2008
+  }
+]

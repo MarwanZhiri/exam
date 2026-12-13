@@ -1,0 +1,6 @@
+# Requêtes de test des routes des livres (extension VSCode REST Client).
+
+@server = http://localhost:3000
+
+### Liste des livres -> 200 [{ id, title, author, year }]
+GET {{server}}/books

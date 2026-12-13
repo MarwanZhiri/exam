@@ -1,5 +1,6 @@
 import express, { Express, Request, Response } from "express";
 import { authController } from "./controllers/auth.controller";
+import { booksController } from "./controllers/books.controller";
 
 export const app: Express = express();
 
@@ -11,3 +12,4 @@ app.get("/", (_req: Request, res: Response) => {
 });
 
 app.use("/auth", authController);
+app.use("/books", booksController);
