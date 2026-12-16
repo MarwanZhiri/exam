@@ -11,6 +11,7 @@ const Layout = ({ user, isLoggedIn, onLogout }: LayoutProps) => (
   <>
     <header>
       <Link to="/">Accueil</Link>
+      <Link to="books">Livres</Link>
       <span className="spacer" />
       {isLoggedIn ? (
         <>
