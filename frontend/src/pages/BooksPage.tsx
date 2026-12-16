@@ -33,6 +33,7 @@ const BooksPage = ({books, error, readenIds, handleClick} :BooksPageProps) =>{
                 checked = {filtre}
                 onChange= { () => {setFiltre((prev) => !prev)}}
             />
+            {filteredBooks.length === 0 ? <Typography> Tous les livres ont été lus</Typography>:
             <Grid>
                 {filteredBooks.map((book) => (
                     <Card key= {book.id}>
@@ -47,6 +48,8 @@ const BooksPage = ({books, error, readenIds, handleClick} :BooksPageProps) =>{
                     </Card>
                 ))}
             </Grid>
+            }
+            
         </>
         
         

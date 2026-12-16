@@ -8,6 +8,7 @@ import RegisterPage from "./pages/RegisterPage";
 import BooksPage from "./pages/BooksPage";
 import {useBook} from "./hooks/useBook";
 import { useRead } from "./hooks/useRead";
+import PasswordsPage from "./pages/PasswordsPage";
 
 const App = () => {
   const auth = useAuth();
@@ -23,7 +24,7 @@ const App = () => {
           <Route path="login" element={<LoginPage onLogin={auth.login} />} />
           <Route path="register" element={<RegisterPage onRegister={auth.register} />} />
           <Route path="books" element = {<BooksPage books={books} error = {error} readenIds= {readenIds} handleClick = {handleClick}/>}/>
-          <Route path="passwords" element = {<PasswordsPage/>} />
+          <Route path="passwords" element = {<PasswordsPage  isLoggedIn = {isLoggedIn} />} />
           {/* <Route path="chrono" element = {<ChronoPage/>} />
            */}
           <Route path="*" element={<NotFoundPage />} />
