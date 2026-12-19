@@ -11,3 +11,13 @@ export const loadReaden = (): number[] => {
             return []; // JSON invalide
         }
     };
+
+export const loadChrono = (): number[] => {
+    try {
+        const stored = localStorage.getItem("chronoSaved");
+        const parsed: unknown = stored ? JSON.parse(stored) : [];
+        return isNumberArray(parsed) ? parsed : [];
+    }catch{
+        return [];
+    }
+}

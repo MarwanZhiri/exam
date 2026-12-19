@@ -13,6 +13,7 @@ const Layout = ({ user, isLoggedIn, onLogout }: LayoutProps) => (
       <Link to="/">Accueil</Link>
       <Link to="books">Livres</Link>
       <Link to="passwords">Changer mod de passe</Link>
+      <Link to="stopwatch">Chrono</Link>
       <span className="spacer" />
       {isLoggedIn ? (
         <>
