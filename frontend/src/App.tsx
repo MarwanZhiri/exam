@@ -24,7 +24,7 @@ const App = () => {
           <Route path="login" element={<LoginPage onLogin={auth.login} />} />
           <Route path="register" element={<RegisterPage onRegister={auth.register} />} />
           <Route path="books" element = {<BooksPage books={books} error = {error} readenIds= {readenIds} handleClick = {handleClick}/>}/>
-          <Route path="passwords" element = {<PasswordsPage  isLoggedIn = {isLoggedIn} />} />
+          <Route path="passwords" element = {<PasswordsPage token={auth.token} isLoggedIn = {isLoggedIn} user= {auth.user}/>} />
           {/* <Route path="chrono" element = {<ChronoPage/>} />
            */}
           <Route path="*" element={<NotFoundPage />} />

@@ -34,7 +34,7 @@
   {
     "id": 5,
     "email": "123@gmail.com",
-    "password": "$2b$10$oSV6lxfkdz4MHKA1bVfHjudVK8OQ9IJxR6jRJiZFMOkXjN4lGHohS",
+    "password": "$2b$10$6K.WYCKKWt5Z3Pv6WpYFqOR3xN6O./bXDSrM4aBPTSX2ScohLOx6m",
     "first_name": "marwan",
     "last_name": "zhiri",
     "role": "user"

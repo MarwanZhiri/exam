@@ -61,3 +61,24 @@ authController.get("/me", AuthService.authorize, (req: AuthenticatedRequest, res
   const userDTO: UserDTO = UsersMapper.toDTO(user);
   return res.status(200).json(userDTO);
 });
+
+
+authController.patch("/password/edit", AuthService.authorize, async (req: AuthenticatedRequest, res: Response) =>{
+  LoggerService.info("[PATCH] /password/edit");
+
+  if(!req.user) return res.sendStatus(401);
+
+  const user = UsersService.getById(req.user.id);
+  if (!user) return res.sendStatus(401);
+
+  const {currentPassword, newPassword} = req.body;
+  if(currentPassword === newPassword)return res.sendStatus(422);
+
+  const isMatch = await UsersService.comparePassword(user.password, currentPassword);
+  if(!isMatch)return res.sendStatus(401);
+
+  const editPassword = await UsersService.editPassword(user, newPassword);
+  if(!editPassword) return res.sendStatus(500);
+
+  return res.sendStatus(204);
+})

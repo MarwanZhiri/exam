@@ -71,4 +71,20 @@ export class UsersService extends AbstractService {
     }
     return user;
   }
+
+  static async comparePassword(hash: string, plain:string){
+    return await bcrypt.compare(plain,hash);
+  }
+
+  static async editPassword(user: User, newPassword: string) : Promise<User| undefined>{
+    const users = this.readUsersDB();
+
+    const u = users.find(u => u.id === user.id);
+    if(!u)return undefined;
+
+    u.password = await bcrypt.hash(newPassword, SALT_ROUNDS);
+    if (!this.writeUsersDB(users)) return undefined;
+
+    return u ;
+  }
 }
